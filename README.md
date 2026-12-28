@@ -32,7 +32,7 @@ const sujan = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,mysql&perline=8" alt="HTML, CSS, JavaScript, React, Node.js, Express, MongoDB, MySQL" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb&perline=8" alt="HTML, CSS, JavaScript, React, Node.js, Express, MongoDB" />
 
 </div>
 
